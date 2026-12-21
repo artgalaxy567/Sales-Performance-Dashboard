@@ -2,7 +2,7 @@
 
 A Power BI dashboard built on the Sample Superstore dataset.
 
-![Dashboard](Sales Performance dashboard.png)
+![Dashboard]( dashboard.png)
 
 ## What it shows
 - Total sales (2.30M), profit (286.40K), profit margin (12.47%), orders and quantity
