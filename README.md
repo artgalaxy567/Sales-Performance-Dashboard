@@ -56,6 +56,7 @@ This project analyzes retail sales data in Power BI to track sales and profit an
 
 ## Project Structure
 
+```text
 Sales-Performance-Dashboard/
 ├── data/
 │   └── Sample - Superstore.csv
@@ -63,3 +64,4 @@ Sales-Performance-Dashboard/
 │   └── Sales_Dashboard.png
 ├── Sales_Dashboard.pbix
 └── README.md
+```
