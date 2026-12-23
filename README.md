@@ -55,6 +55,7 @@ This project analyzes retail sales data in Power BI to track sales and profit an
 - Building an interactive dashboard
 
 ## Project Structure
+
 Sales-Performance-Dashboard/
 ├── data/
 │   └── Sample - Superstore.csv
