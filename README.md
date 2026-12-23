@@ -1,27 +1,64 @@
 # Sales Performance Dashboard
 
-A Power BI dashboard built on the Sample Superstore dataset.
+## Project Overview
+This project analyzes retail sales data in Power BI to track sales and profit and to find which regions, categories and products perform best.
 
+## Dataset
+- Dataset: Sample Superstore
+- Orders: 5,009
+- Period: 2014 to 2017
+- Main columns: Order Date, Region, State, Segment, Category, Sub-Category, Product Name, Sales, Quantity, Profit
+
+## Technologies Used
+- Power BI Desktop
+- Power Query
+- DAX
+
+## Project Tasks
+1. Load the dataset into Power BI.
+2. Check and set the column data types.
+3. Create a Profit Margin measure with DAX.
+4. Calculate total sales, profit, quantity and orders.
+5. Compare profit across regions.
+6. Compare sales across categories and segments.
+7. Find the top 5 products by sales.
+8. Find the loss-making sub-categories.
+9. Analyze the monthly sales trend.
+10. Build an interactive dashboard with slicers.
+
+## Key Findings
+- Total sales are 2.30M and total profit is 286.40K.
+- The profit margin is 12.47%.
+- West is the most profitable region (about 108K).
+- Technology has the highest sales.
+- Copiers give the highest profit.
+- Tables, Bookcases and Supplies make a loss.
+- Sales rise in the last months of the year.
+
+## Dashboard Preview
 ![Dashboard](dashboard.png)
 
-## What it shows
-- Total sales (2.30M), profit (286.40K), profit margin (12.47%), orders and quantity
+## Dashboard Features
+- KPI cards for sales, profit, profit margin, quantity and orders
 - Monthly sales trend
 - Sales by category and segment
 - Profit by region and sub-category
 - Top 5 products by sales
-- Slicers for region, year and category
+- Red bars for loss-making sub-categories
+- Slicers for Year, Region and Category
 
-## Findings
-- West is the most profitable region (about 108K)
-- Copiers earn the most profit
-- Tables, Bookcases and Supplies are making losses
+## Learning Outcomes
+- Loading and cleaning data in Power Query
+- Writing DAX measures
+- Using the Top N filter
+- Conditional formatting
+- Building an interactive dashboard
 
-## Tools
-Power BI Desktop, DAX
-
-## DAX measure
-    Profit Margin = DIVIDE(SUM('Sample - Superstore'[Profit]), SUM('Sample - Superstore'[Sales]))
-
-## How to open
-Download the .pbix file and open it in Power BI Desktop.
+## Project Structure
+Sales-Performance-Dashboard/
+├── data/
+│   └── Sample - Superstore.csv
+├── images/
+│   └── Sales_Dashboard.png
+├── Sales_Dashboard.pbix
+└── README.md
